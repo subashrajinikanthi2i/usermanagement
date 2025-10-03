@@ -1,0 +1,26 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5454/usermgmt
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: false
+
+app:
+  jwt:
+    secret: "change-this-secret-in-prod-please-32bytes-min"
+    expiration-ms: 3600000
+
+logging:
+  level:
+    org.springframework.security: INFO
+
+
